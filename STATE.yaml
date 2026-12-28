@@ -11,6 +11,9 @@ waiting: []
 blockers: []
 decisions_needed: []
 done:
+  - what: README med problemet først og kontaktlenke
+    at: '2026-12-28'
+    evidence: README.md
   - what: Offline node:test-suite for proxyen
     at: '2026-09-11'
     evidence: 'PR #2'

@@ -1,12 +1,18 @@
 # nokto-integration-kit
 
-Integration utilities and patterns used across Nokto's external API connections.
+**An AI tool that needs product data has to handle login, expired tokens, timeouts and bad answers. This handles them in one place.**
+
+[![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) · [MIT](LICENSE)
+
+A proxy between AI tools that speak MCP (Model Context Protocol) and the Shopify Catalog API, plus the design principles I follow for API integrations.
+
+50 tests. They run offline, without credentials.
 
 ## Contents
 
 ### `src/mcp_shopify_catalog.mjs`
 
-MCP (Model Context Protocol) proxy for the Shopify Catalog API. Handles OAuth token refresh automatically. Accepts JSON-RPC 2.0 over stdin and forwards to Shopify's MCP endpoint.
+MCP proxy for the Shopify Catalog API. Handles OAuth token refresh automatically. Accepts JSON-RPC 2.0 over stdin and forwards to Shopify's MCP endpoint.
 
 **Setup:**
 
@@ -72,3 +78,14 @@ npm test
 
 Design guidelines for external API integrations: timeouts, retries, rate limiting, webhook verification, error handling, logging, and Shopify-specific rules.
 
+## Known limitations
+
+- The proxy does not negotiate an MCP protocol version and does not support batch messages.
+- Forwarded calls are never retried.
+- The tests use a stubbed `fetch`. They do not call Shopify.
+
+## Need this in your business?
+
+Built by [Edin Nokto](https://github.com/noktohq), Founder | Systems Architect & AI Engineer.
+
+**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-integration-kit#kontaktForm)** Reply within one business day. Fixed price before I start.
