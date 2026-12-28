@@ -1,12 +1,8 @@
 # nokto-integration-kit
 
-**An AI tool that needs product data has to handle login, expired tokens, timeouts and bad answers. This handles them in one place.**
+**AI tools need product data. This handles login, timeouts and errors.**
 
 [![CI](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-integration-kit/actions/workflows/ci.yml) · [MIT](LICENSE)
-
-A proxy between AI tools that speak MCP (Model Context Protocol) and the Shopify Catalog API, plus the design principles I follow for API integrations.
-
-50 tests. They run offline, without credentials.
 
 ## Contents
 
@@ -86,6 +82,4 @@ Design guidelines for external API integrations: timeouts, retries, rate limitin
 
 ## Need this in your business?
 
-Built by [Edin Nokto](https://github.com/noktohq), Founder | Systems Architect & AI Engineer.
-
-**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-integration-kit#kontaktForm)** Reply within one business day. Fixed price before I start.
+**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-integration-kit#kontaktForm)**
